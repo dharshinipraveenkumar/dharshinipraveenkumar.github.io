@@ -7,7 +7,7 @@
   const MUHURTHAM = new Date("2027-02-28T18:00:00+05:30").getTime();
 
   // Replace with your actual published invitation URL.
-  const SITE_URL = "https://praveenwedsdharshini.github.io/";
+  const SITE_URL = "https://dharshinipraveenkumar.github.io/";
 
   const VENUE = "GKM Palace, Madurai, Tamil Nadu";
 
