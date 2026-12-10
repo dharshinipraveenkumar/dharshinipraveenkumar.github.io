@@ -796,7 +796,7 @@
     // SITE_URL;
 
     const shareText =
-    "With Love in Our Hearts and Dreams for Tomorrow\n\nWith happy hearts and our families’ blessings, we invite you to celebrate one of the most special moments of our lives. Having you with us would make our day even more meaningful as we begin our forever together.\n\nPraveenkumar ❤️ Devadharshini\n\Reception:\n28 February 2027 | 6:0 PM onwards\n\nVenue:\nDr R C Anandhi Mahaal,\nSulur.\n\nYour presence and blessings will make our celebration truly special.\n\n" +
+    "With Love in Our Hearts and Dreams for Tomorrow\n\nWith happy hearts and our families’ blessings, we invite you to celebrate one of the most special moments of our lives. Having you with us would make our day even more meaningful as we begin our forever together.\n\nPraveenkumar ❤️ Devadharshini\n\Reception:\n28 February 2027 | 6:00 PM onwards\n\nVenue:\nDr R C Anandhi Mahaal,\nSulur.\n\nYour presence and blessings will make our celebration truly special.\n\n" +
     SITE_URL;
 
   const waUrl =
